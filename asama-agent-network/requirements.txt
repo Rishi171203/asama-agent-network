@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+SQLAlchemy
+psycopg[binary]
+pgvector
+pydantic
+pydantic-settings
+python-dotenv
+pytest
+httpx
